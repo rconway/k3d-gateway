@@ -1,0 +1,20 @@
+NAME                                           CREATED AT
+addons.k3s.cattle.io                           2026-01-31T21:19:45Z
+backendlbpolicies.gateway.networking.k8s.io    2026-01-31T21:28:13Z
+backendtlspolicies.gateway.networking.k8s.io   2026-01-31T21:28:13Z
+contourconfigurations.projectcontour.io        2026-01-31T21:20:16Z
+contourdeployments.projectcontour.io           2026-01-31T21:20:16Z
+etcdsnapshotfiles.k3s.cattle.io                2026-01-31T21:19:45Z
+extensionservices.projectcontour.io            2026-01-31T21:20:16Z
+gatewayclasses.gateway.networking.k8s.io       2026-01-31T21:25:55Z
+gateways.gateway.networking.k8s.io             2026-01-31T21:25:55Z
+grpcroutes.gateway.networking.k8s.io           2026-01-31T21:25:55Z
+helmchartconfigs.helm.cattle.io                2026-01-31T21:19:45Z
+helmcharts.helm.cattle.io                      2026-01-31T21:19:45Z
+httpproxies.projectcontour.io                  2026-01-31T21:20:16Z
+httproutes.gateway.networking.k8s.io           2026-01-31T21:25:55Z
+referencegrants.gateway.networking.k8s.io      2026-01-31T21:25:55Z
+tcproutes.gateway.networking.k8s.io            2026-01-31T21:28:13Z
+tlscertificatedelegations.projectcontour.io    2026-01-31T21:20:16Z
+tlsroutes.gateway.networking.k8s.io            2026-01-31T21:28:14Z
+udproutes.gateway.networking.k8s.io            2026-01-31T21:28:14Z
